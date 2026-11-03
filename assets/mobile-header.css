@@ -145,10 +145,8 @@ header .brand-mobile-lockup {
     white-space: normal;
   }
 
-  header nav .header-consultation {
-    display: inline-flex !important;
-    width: 100%;
-    margin: 8px 0 0 !important;
+  header nav > .btn {
+    display: none !important;
   }
 }
 
