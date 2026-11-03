@@ -1,0 +1,190 @@
+header .brand-mobile-lockup {
+  display: none;
+}
+
+@media (max-width: 760px) {
+  header.blog-header {
+    background: #081b3b;
+  }
+
+  header .nav {
+    height: auto;
+    min-height: 64px;
+    gap: 8px;
+    padding: 8px 16px;
+  }
+
+  header .brand-desktop-name {
+    display: none;
+  }
+
+  header .brand-mobile-lockup {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #fff;
+  }
+
+  header .brand-mobile-lockup img {
+    width: 46px;
+    height: 46px;
+    object-fit: contain;
+  }
+
+  header .brand-mobile-name {
+    display: block;
+    color: #fff !important;
+    font-size: 15px;
+    line-height: 1.15;
+  }
+
+  header .brand-mobile-name small {
+    display: block;
+    margin-top: 3px;
+    color: #c6d7f1;
+    font-size: 9px;
+    line-height: 1.25;
+    letter-spacing: 0.2px;
+  }
+
+  header .brand-lockup {
+    min-width: 0;
+    max-width: calc(100% - 52px);
+    gap: 8px;
+  }
+
+  header .brand-logo {
+    width: 46px;
+    height: 46px;
+  }
+
+  header .brand .brand-name {
+    min-width: 0;
+    font-size: 15px;
+    line-height: 1.15;
+  }
+
+  header .brand-name small {
+    max-width: 170px;
+    margin-top: 3px;
+    font-size: 9px;
+    line-height: 1.25;
+    letter-spacing: 0.2px;
+  }
+
+  header .menu {
+    display: grid;
+    flex: 0 0 44px;
+    width: 44px;
+    height: 44px;
+    place-items: center;
+    padding: 0;
+    color: #fff;
+    background: #142e54;
+    border-color: #50698d;
+    border-radius: 4px;
+  }
+
+  header .menu svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  header nav {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: 0;
+    z-index: 40;
+    display: none;
+    width: 100%;
+    max-height: calc(100vh - 64px);
+    max-height: calc(100dvh - 64px);
+    overflow-y: auto;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 2px;
+    padding: 12px 16px 18px;
+    background: #081b3b !important;
+    color: #fff !important;
+    border-bottom: 1px solid #243b60;
+    box-shadow: 0 12px 22px #0004;
+  }
+
+  header nav.open {
+    display: flex;
+  }
+
+  header nav > a {
+    padding: 10px 4px;
+    color: #fff !important;
+  }
+
+  header nav .nav-dropdown {
+    width: 100%;
+  }
+
+  header nav .nav-submenu {
+    position: static;
+    display: grid;
+    width: 100%;
+    max-height: none;
+    overflow: visible;
+    padding: 2px 0 8px 12px;
+    border: 0;
+    border-left: 1px solid #52637c;
+    border-radius: 0;
+    box-shadow: none;
+    background: transparent;
+  }
+
+  header nav .nav-submenu a {
+    padding: 8px 10px;
+    color: #e5edf8;
+    font-size: 13px;
+    white-space: normal;
+  }
+
+  header nav .header-consultation {
+    display: inline-flex !important;
+    width: 100%;
+    margin: 8px 0 0 !important;
+  }
+}
+
+@media (max-width: 380px) {
+  header .nav {
+    padding-right: 12px;
+    padding-left: 12px;
+  }
+
+  header .brand-logo {
+    width: 42px;
+    height: 42px;
+  }
+
+  header .brand-mobile-lockup img {
+    width: 42px;
+    height: 42px;
+  }
+
+  header .brand-lockup {
+    gap: 6px;
+  }
+
+  header .brand .brand-name {
+    font-size: 14px;
+  }
+
+  header .brand-mobile-name {
+    font-size: 14px;
+  }
+
+  header .brand-name small {
+    font-size: 8px;
+  }
+
+  header .brand-mobile-name small {
+    font-size: 8px;
+  }
+}

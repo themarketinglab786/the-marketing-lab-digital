@@ -1,0 +1,43 @@
+@media (max-width: 760px) {
+  #services .services,
+  .homepage-services .services,
+  .portfolio-grid,
+  .home-project-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.viewer-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 12px;
+}
+
+.viewer-controls button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  margin: 0;
+  padding: 8px 14px;
+}
+
+.viewer-count {
+  min-width: 5ch;
+  color: var(--muted);
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 480px) {
+  .image-viewer {
+    padding: 12px;
+  }
+
+  .viewer-controls {
+    gap: 8px;
+  }
+}
