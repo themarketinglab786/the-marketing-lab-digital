@@ -126,7 +126,7 @@ header .brand-mobile-lockup {
 
   header nav .nav-submenu {
     position: static;
-    display: grid;
+    display: none !important;
     width: 100%;
     max-height: none;
     overflow: visible;
