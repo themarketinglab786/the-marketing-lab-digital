@@ -15,3 +15,119 @@
   margin-right:10px;
   background:url("/assets/the-marketing-lab-logo.png") center/contain no-repeat;
 }
+
+/* Match the homepage header */
+header.blog-header{
+  background:#081b3b;
+  border-bottom:1px solid #243b60;
+  color:#fff;
+}
+header.blog-header .nav{
+  height:84px;
+  min-height:84px;
+  gap:14px;
+  padding-top:6px;
+  padding-bottom:6px;
+}
+header.blog-header .brand{
+  display:flex;
+  align-items:center;
+  gap:14px;
+  min-width:0;
+  color:#fff;
+  font-family:Arial,Helvetica,sans-serif;
+  font-size:23px;
+  font-weight:700;
+  line-height:1.2;
+  letter-spacing:-.35px;
+}
+header.blog-header .brand-desktop-name{
+  display:inline-flex;
+  align-items:center;
+  color:#fff!important;
+  font-size:23px;
+  line-height:1.2;
+  letter-spacing:-.35px;
+  white-space:nowrap;
+}
+header.blog-header .brand-desktop-name span{
+  color:#fff;
+  margin-left:4px;
+}
+header.blog-header .brand-desktop-name::before{
+  width:64px;
+  height:64px;
+  flex-basis:64px;
+  margin-right:14px;
+  background:url("/assets/the-marketing-lab-logo-white.png") center/contain no-repeat;
+}
+header.blog-header nav{
+  display:flex;
+  align-items:center;
+  flex-wrap:nowrap;
+  gap:12px;
+  color:#fff;
+  font-size:14px;
+}
+header.blog-header nav>a{
+  color:#fff;
+  white-space:nowrap;
+}
+header.blog-header nav>a:hover,
+header.blog-header nav>a[aria-current="page"]{
+  color:#b5f563;
+}
+header.blog-header nav>.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:44px;
+  margin:0;
+  padding:11px 12px;
+  background:#ffcc00;
+  color:#081b3b;
+  border:1px solid #ffcc00;
+  border-radius:5px;
+  font-size:14px;
+  white-space:nowrap;
+}
+header.blog-header .menu{
+  background:#142e54;
+  color:#ffcc00;
+  border:1px solid #50698d;
+  border-radius:4px;
+}
+
+@media(max-width:1000px){
+  header.blog-header .nav{
+    height:88px;
+    min-height:88px;
+  }
+  header.blog-header nav{
+    gap:8px;
+  }
+}
+@media(max-width:850px){
+  header.blog-header .brand-desktop-name{
+    display:none;
+  }
+  header.blog-header .brand-mobile-lockup{
+    display:flex;
+  }
+  header.blog-header .nav{
+    height:88px;
+    min-height:88px;
+  }
+  header.blog-header nav{
+    top:100%;
+  }
+}
+@media(max-width:380px){
+  header.blog-header .brand-mobile-name{
+    font-size:17px;
+  }
+  header.blog-header .brand-mobile-lockup img{
+    width:48px;
+    height:48px;
+  }
+}
