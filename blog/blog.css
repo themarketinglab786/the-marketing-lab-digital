@@ -214,3 +214,37 @@ header.blog-header .menu{
     border-radius:14px;
   }
 }
+
+/* Match the main website's colour palette across blog and article pages. */
+:root{
+  --blue:#2563eb;
+  --navy:#081b3b;
+  --green:#b5f563;
+  --yellow:#ffcc00;
+  --orange:#ff8a2b;
+  --purple:#7436ce;
+  --ink:#14233b;
+  --muted:#526581;
+  --pale:#e8f0fc;
+  --line:#bfd1ec;
+}
+body{background:#e8f0fc;color:#14233b}
+.card{
+  background:#e3edfc;
+  border-color:#bfd1ec;
+  box-shadow:0 5px 18px #081b3b0d;
+}
+.card h2,.card h3{color:#081b3b}
+.card p,.article p,.article li{color:#344760}
+.card .tag,.card a,.breadcrumbs a{color:#2563eb}
+.note{
+  background:#e3edfc;
+  border-left-color:#2563eb;
+}
+.cta{background:#123b7d}
+.cta .btn{
+  background:#ffcc00;
+  color:#081b3b;
+}
+.article h1,.article h2,.article h3{color:#081b3b}
+.meta,.breadcrumbs{color:#526581}
