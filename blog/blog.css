@@ -136,3 +136,81 @@ header.blog-header .menu{
   header.blog-header .brand-mobile-name{font-size:17px}
   header.blog-header .brand-mobile-name small{font-size:9px}
 }
+
+.hero{
+  position:relative;
+  overflow:hidden;
+  background:
+    radial-gradient(ellipse at 86% 20%,#2563eb66,transparent 36%),
+    linear-gradient(118deg,#081b3b 0%,#0b2854 58%,#123b7d 100%);
+  padding:0;
+}
+.hero .wrap{
+  position:relative;
+  display:flex;
+  min-height:430px;
+  flex-direction:column;
+  justify-content:center;
+  padding:70px 48% 70px 28px;
+}
+.hero .wrap::after{
+  position:absolute;
+  top:50%;
+  right:28px;
+  width:42%;
+  aspect-ratio:1;
+  content:"";
+  transform:translateY(-50%);
+  border:1px solid #ffffff3b;
+  border-radius:20px;
+  background:#0b2854 url("/assets/digital-marketing-hero.webp") center/cover no-repeat;
+  box-shadow:0 24px 60px #0005,0 0 0 10px #ffffff0a;
+}
+.hero .eyebrow{
+  width:fit-content;
+  padding:7px 12px;
+  border:1px solid #93c5fd66;
+  border-radius:999px;
+  background:#ffffff0d;
+  color:#bfdbfe;
+  font-size:11px;
+  letter-spacing:1.5px;
+}
+.hero h1{
+  max-width:620px;
+  margin:16px 0;
+  font-size:clamp(38px,4.6vw,60px);
+  letter-spacing:-1.8px;
+}
+.hero p{
+  max-width:550px;
+  margin:0;
+  color:#d6e3f5;
+  font-size:17px;
+  line-height:1.7;
+}
+
+@media(max-width:850px){
+  .hero .wrap{
+    min-height:0;
+    padding:56px 28px 44px;
+  }
+  .hero .wrap::after{
+    position:relative;
+    top:auto;
+    right:auto;
+    width:min(100%,520px);
+    margin:32px auto 0;
+    transform:none;
+  }
+}
+@media(max-width:600px){
+  .hero .wrap{padding:44px 22px 36px}
+  .hero h1{font-size:clamp(36px,10vw,48px)}
+  .hero p{font-size:16px}
+  .hero .wrap::after{
+    width:100%;
+    margin-top:26px;
+    border-radius:14px;
+  }
+}
