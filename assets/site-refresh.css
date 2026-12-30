@@ -141,3 +141,6 @@ main .lp-hero .lp-actions{justify-content:flex-start!important;text-align:left!i
 .tml-markets>.wrap>p{color:#2b3d55;max-width:760px}
 .tml-guides-line{margin-top:22px;color:#2b3d55;line-height:1.9}
 .tml-guides-line a{color:#164cde;font-weight:600}
+
+/* Footer brand: stack logo above name on desktop so it fits its column */
+@media (min-width:1101px){footer .footer-brand .brand-lockup{flex-direction:column;align-items:flex-start;gap:12px;max-width:100%}footer .footer-brand .brand-name{white-space:normal;max-width:100%}footer .footer-brand .brand-name small{display:block;white-space:normal;margin-top:4px}}
