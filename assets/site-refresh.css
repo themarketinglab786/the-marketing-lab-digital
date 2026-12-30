@@ -166,3 +166,11 @@ main .lp-hero .lp-actions{justify-content:flex-start!important;text-align:left!i
 .tml-local ul li,.tml-local ol li{color:#334155;opacity:1}
 .tml-local li strong{color:#0f1d3a}
 .tml-local ul{list-style:disc}.tml-local ol{list-style:decimal}
+/* Homepage hero: more breathing room */
+.new-hero{padding-top:72px!important;padding-bottom:84px!important}
+.new-hero .eyebrow{margin-bottom:18px!important}
+.new-hero h1{margin:0 0 22px!important;line-height:1.08!important}
+.new-hero .intro{margin:0 0 30px!important;line-height:1.7!important;font-size:18px!important}
+.new-hero .hero-contact-actions{margin-bottom:30px!important}
+.new-hero-grid{gap:56px!important;align-items:center!important}
+@media (max-width:900px){.new-hero{padding-top:40px!important;padding-bottom:52px!important}.new-hero .intro{font-size:16.5px!important}.new-hero-grid{gap:36px!important}}
