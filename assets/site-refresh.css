@@ -144,3 +144,25 @@ main .lp-hero .lp-actions{justify-content:flex-start!important;text-align:left!i
 
 /* Footer brand: stack logo above name on desktop so it fits its column */
 @media (min-width:1101px){footer .footer-brand .brand-lockup{flex-direction:column;align-items:flex-start;gap:12px;max-width:100%}footer .footer-brand .brand-name{white-space:normal;max-width:100%}footer .footer-brand .brand-name small{display:block;white-space:normal;margin-top:4px}}
+
+/* Google reviews block */
+.tml-reviews{padding:72px 0;background:#fff}
+.tml-reviews .wrap{max-width:1100px}
+.tml-reviews h2{margin:6px 0 8px}
+.tml-reviews-sub{color:#5b6475;margin:0 0 28px}
+.tml-review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.tml-review{margin:0;background:#f7f9fc;border:1px solid #e3e8f0;border-radius:14px;padding:22px 22px 18px;display:flex;flex-direction:column;gap:12px}
+.tml-stars{display:flex;gap:2px;color:#f5b301}
+.tml-stars svg{width:18px;height:18px}
+.tml-review blockquote{margin:0;font-size:15.5px;line-height:1.6;color:#1d2433;flex:1}
+.tml-review figcaption{font-weight:600;font-size:14px;color:#1d2433}
+.tml-review figcaption span{font-weight:400;color:#6b7385}
+.tml-reviews-link{margin:22px 0 0}
+.tml-reviews-link a{font-weight:600}
+.tml-local h3{margin:28px 0 10px}
+.tml-local ul,.tml-local ol{padding-left:22px}
+.tml-local li{margin:0 0 10px;line-height:1.65}
+@media (max-width:900px){.tml-review-grid{grid-template-columns:1fr}.tml-reviews{padding:52px 0}}
+.tml-local ul li,.tml-local ol li{color:#334155;opacity:1}
+.tml-local li strong{color:#0f1d3a}
+.tml-local ul{list-style:disc}.tml-local ol{list-style:decimal}
